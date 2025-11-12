@@ -1,0 +1,57 @@
+sudo apt-get update
+sudo apt-get upgrade -y
+sudo apt-get install build-essential -y
+sudo apt-get install python3-dev -y
+sudo apt-get install git -y
+sudo apt-get install swig -y
+sudo apt-get install liblapack-dev libatlas-base-dev -y
+sudo apt-get install curl -y
+sudo apt-get install ffmpeg -y
+sudo apt-get install portaudio19-dev -y
+sudo apt-get install python3-pyaudio -y
+sudo apt-get install sox -y
+
+
+pip install --upgrade pip setuptools
+pip install cython
+pip install torch torchvision
+pip install sounddevice simpleaudio pydub
+pip install onnxruntime-gpu
+pip install onnxruntime
+pip install openai-whisper torchaudio librosa
+pip install langchain langchain-core langchain-community langchain-experimental
+pip install rich
+pip install pytorch-lightning
+pip install swig
+
+
+curl -fsSL https://ollama.com/install.sh | sh
+ollama run gemma:2b
+
+
+
+######Build the Docker Image:#######
+docker build -t svara .
+
+######Run the Docker Container (CPU Only):########
+docker run -it --rm --name svara-live svara
+
+######Run the Docker Container with GPU Support:########
+docker run --gpus all -it --rm --name svara-live svara
+
+
+###################################################################
+sudo apt-get install portaudio19
+sudo apt-get install libasound2-dev
+sudo apt install jackd2
+sudo apt-get install alsa-base alsa-oss alsa-utils alsa-tools
+sudo apt-get install libasound2-plugins
+sudo apt-get install pavucontrol
+sudo apt install pulseaudio
+sudo apt install libdssialsacompat-dev
+sudo apt-get install --fix-missing
+
+
+pip install piper-phonemize phonemizer
+pip install dimits
+###################################################################

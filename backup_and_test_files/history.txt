@@ -1,0 +1,239 @@
+
+   17  sudo snap install code
+   18  sudo apt-get install gnome-shell-extensions
+   19  sudo apt-get install gnome-shell-extension-prefs
+
+   22  python
+   23  python3
+
+   27  sudo apt install python3.12-venv
+   28  python3 -m venv .env
+   29  source .env/bin/activate
+
+   31  pip install openai-whisper
+   32  pip install langchain
+   33  pip install langchain-core
+   34  pip install langchain-community
+   35  pip install langchain-experimental
+
+   39  pip install rich
+
+   44  pip install dimits
+
+   47  pip install torchaudio
+
+   50  pip install pyaudio
+   51  sudo apt install pyaudio
+   52  sudo apt-get install portaudio19-dev
+   53  pip install pyaudio
+   54  sudo apt-get install libasound
+   55  sudo apt-get install libasound2
+   56  sudo apt-get install libasound2-dev
+   57  sudo apt-get install portaudio
+   58  sudo apt-get install portaudio19
+
+   60  pip install pyaudio
+   61  sudo apt-get install build-essential
+   62  sudo apt-get install python3-pyaudio
+
+   65  pip install pyaudio
+   66  pip install --upgrade pip setuptools
+   67  pip install pyaudio
+
+   69  sudo apt-get install python3-dev
+   70  systemctl daemon-reload
+
+   72  pip install pyaudio
+
+   77  sudo apt-get install python3-pyaudio sox
+
+   87  sudo apt install git
+   92  pip install swig
+
+  101  sudo apt-get install swig
+  102  sudo apt-get install liblapack-dev libatlas-base-dev
+
+  120  sudo systemctl restart alsa-restore
+  121  sudo systemctl restart alsa-state
+  122  sudo usermod -a -G audio somesh
+  123  jack_control start
+  124  sudo apt install jackd2
+  125  jack_control start
+
+  128  sudo apt-get upgrade alsa-base
+  129  sudo systemctl restart alsa-restore
+  130  sudo systemctl restart alsa-state
+
+  133  sudo apt  install curl
+  134  curl -fsSL https://ollama.com/install.sh | sh
+  135  ollama run gemma:2b
+
+  138  sudo apt-get install alsa-oss alsa-utils alsa-tools
+  139  sudo apt-get upgrade libasound2
+  140  sudo apt-get install libasound2
+  141  sudo apt-get install libasound2-plugins
+
+  143  sudo nano /etc/asound.conf
+  144  sudo reboot
+  145  cd Desktop/SVARA/
+  146  aplay -l
+
+  152  sudo nano /etc/asound.conf
+  153  sudo nano /etc/modprobe.d/alsa-base.conf 
+  154  jackd -d alsa
+  155  jack_control stop
+  156  sudo systemctl disable jackd
+  157  pip install sounddevice
+  158  alsactl init
+
+  160  systemctl daemon-reload
+
+  164  sudo usermod -aG audio $USER
+
+  187  onnxruntime-gpu
+  188  pip install onnxruntime-gpu
+  189  pip install onnxruntime
+  190  pip install piper-phonemize
+  191  pip install phonemizer
+  192  pip install cython
+  193  pip install librosa
+  194  pip install pytorch-lightning
+
+  208  tar -xvf /home/somesh/Downloads/piper_amd64.tar.gz -C .
+  210  cd piper
+  
+  217  echo 'Hello, My name is Somesh Sharma.' | ./piper --model model/en_US-hfc_female-medium.onnx --output_file welcome.wav
+
+  231  pip install simpleaudio
+
+  237  echo 'Hello, My name is Somesh Sharma.' | TTS_Synthesis/piper/piper --model TTS_Synthesis/piper/model/en_US-hfc_female-medium.onnx --output_file welcome.wav
+
+  260  aplay welcome.wav 
+  261  simpleaudio welcome.wav 
+
+  294  jack_control stop
+  295  sudo apt-get purge jackd2 alsa-base alsa-utils
+
+  297  cd /etc/alsa/
+
+  299  cat conf.d/
+  300  cd ..
+  301  rm -r alsa/
+  302  ls
+  303  rm -r alsa
+  304  sudo rm -r alsa
+  305  rm asound.conf 
+  306  sudo rm asound.conf 
+
+  309  sudo which alsa
+
+  313  which alsa
+  314  which jack
+  315  sudo reboot
+
+  318  systemctl status jack
+  319  sudo nano /etc/asound.conf
+
+  321  echo "export ALSA_DEBUG=none" >> ~/.bashrc
+
+  329  echo "export ALSA_DEBUG=none" >> .env
+  330  deactivate
+  331  echo "export ALSA_DEBUG=none" >> ~/.bashrc
+
+  336  cd /dev/shm/jack-1000/default/jack_0
+  337  cd /dev/shm/
+
+  343  sudo apt install alsa-base
+
+  347  alsa force-unload
+  348  sudo force-unload
+  349  sudo alsa force-unload
+  350  sudo alsa force-reload
+  351  alsa TTS_Synthesis/output.wav 
+  352  sudo reboot
+
+  355  sudo apt-get install jackd2 alsa-base alsa-utils
+  356  sudo apt-get update
+  357  sudo apt-get--fix-missing
+  358  sudo apt-get --fix-missing
+  359  sudo apt-get install --fix-missing
+  360  sudo apt-get update
+  361  sudo apt-get upgrade
+  362  sudo apt update
+  363  sudo apt-get install jackd2 alsa-base alsa-utils
+  364  sudo apt update
+  365  sudo apt upgrade
+  366  sudo apt-get install --fix-missing
+  367  clear
+  368  alsa "this is a test"
+  369  sudo reboot
+
+  374  /sbin/alsa reload
+  375  sudo /sbin/alsa reload
+  376  sudo /sbin/alsa force-reload
+  377  /sbin/alsa TTS_Synthesis/output.wav 
+
+  380  echo 'Hello, My name is Somesh Sharma.' | TTS_Synthesis/piper/piper --model model/en_US-hfc_female-medium.onnx --output_file welcome.wav
+  381  echo 'Hello, My name is Somesh Sharma.' | TTS_Synthesis/piper/piper --model TTS_Synthesis/model/en_US-hfc_female-medium.onnx --output_file welcome.wav
+  382  echo 'Hello, My name is Somesh Sharma.' | TTS_Synthesis/piper/piper --model TTS_Synthesis/piper/model/en_US-hfc_female-medium.onnx --output_file welcome.wav
+
+  389  pip install simpleaudio
+
+  392  pip install -U setuptools
+
+  394  pip install distutils
+
+  402  sudo systemctl restart alsa-restore
+  403  sudo systemctl restart alsa-state
+  404  groups
+
+  411  sudo apt-get install pavucontrol
+  412  pavucontrol
+  413  pulseaudio -k
+  414  sudo apt install pulseaudio
+
+  416  pulseaudio -k
+  417  pavucontrol
+  418  pulseaudio -k
+  419  pulseaudio --start
+  420  pulseaudio --check
+  421  sudo systemctl restart alsa-restore
+  422  sudo systemctl restart alsa-state
+  423  sudo reboot
+  424  pavucontrol
+
+  430  pavucontrol
+  431  sudo nano /etc/pulse/default.pa
+  432  sudo cat /etc/pulse/default.pa
+  433  sudo cd /etc/pulse/default.pa.d/
+  434  cd /etc/pulse/default.pa.d/
+
+  436  pavucontrol
+  437  sudo nano /etc/pulse/default.pa.d/disable-hdmi.pa
+
+  439  pactl list short sinks
+  440  pactl list short sources
+  441  pulseaudio -k
+  442  pulseaudio --start
+  443  pulseaudio -k
+
+  445  pavucontrol
+
+  453  gdb --args python main.py
+  454  pip install --upgrade pip
+  455  pip install --upgrade simpleaudio
+  456  sudo apt install ffmpeg
+  457  pip install pydub
+
+  479  sudo apt install libdssialsacompat-dev
+
+  483  sudo apt-get remove bluez-alsa
+
+  486  nano /usr/share/alsa/alsa.conf
+  487  sudo nano /usr/share/alsa/alsa.conf
+
+  489  sudo nano /usr/share/alsa/alsa.conf
+
+  491  sudo nano /usr/share/alsa/alsa.conf
+
+  493  sudo nano /usr/share/alsa/alsa.conf
